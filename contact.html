@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>お問い合わせ | 株式会社翔英</title>
+    <meta name="description" content="ご依頼及び業務内容へのご質問などお気軽にお問い合わせください。電話: 03-6802-7131" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="side">
+        <div class="side-top">
+          <a class="brand" href="./index.html"><img src="./img/logo-transparent.png" alt="株式会社翔英" /></a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span><span></span><span></span><span class="sr-only">メニューを開閉</span>
+          </button>
+        </div>
+        <p class="tag">CIVIL ENGINEERING</p>
+        <nav id="mobile-menu" class="side-nav" aria-label="セクションナビ">
+          <a href="./index.html">トップ</a>
+          <a href="./company.html">会社概要</a>
+          <a href="./business.html">事業内容</a>
+          <a href="./works.html">施工実績</a>
+          <a href="#contact-main">お問い合わせ</a>
+        </nav>
+        <div class="side-contact">
+          <p>TEL</p>
+          <a href="tel:03-6802-7131">03-6802-7131</a>
+          <small>9:00-18:00（土日祝除く）</small>
+        </div>
+      </aside>
+
+      <main class="main">
+        <section id="contact-main" class="section block page-hero reveal">
+          <p class="kicker">CONTACT</p>
+          <h1>お問い合わせ</h1>
+          <p>ご依頼及び業務内容へのご質問など、お気軽にお問い合わせください。</p>
+        </section>
+
+        <section class="section block reveal">
+          <div class="head"><p>01</p><h2>電話でのお問い合わせ</h2></div>
+          <a class="contact-panel" href="tel:03-6802-7131">
+            <strong>03-6802-7131</strong>
+            <span>受付時間：9:00～18:00（日曜・祝日を除く）</span>
+          </a>
+        </section>
+
+        <section class="section block reveal">
+          <div class="head"><p>02</p><h2>メールでのお問い合わせ</h2></div>
+          <p class="section-note">2営業日以内に弊社担当者よりご連絡いたします。</p>
+          <form class="contact-form" action="#" method="post">
+            <label>お名前<input type="text" name="name" required /></label>
+            <label>会社名<input type="text" name="company" /></label>
+            <label>メールアドレス<input type="email" name="email" required /></label>
+            <label>電話番号<input type="tel" name="tel" /></label>
+            <label>お問い合わせ内容<textarea name="message" rows="6" required></textarea></label>
+            <button class="btn primary" type="submit">送信する</button>
+          </form>
+        </section>
+
+        <section class="brand-logos-section reveal">
+          <div class="brand-logos">
+            <img src="./img/logo-1-removebg-preview-1.png" alt="東洋グループ ロゴ" />
+            <img src="./img/logo-2_transparent-1.png" alt="東洋グループ ロゴマーク" />
+          </div>
+        </section>
+
+        <footer class="footer">
+          <p>Copyright &copy; <span id="year"></span> 株式会社翔英 All Rights Reserved.</p>
+        </footer>
+      </main>
+    </div>
+
+        <script src="./js/app.js"></script>
+
+  </body>
+</html>
